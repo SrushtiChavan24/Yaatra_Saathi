@@ -1,0 +1,95 @@
+/* src/components/Sidebar.css */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: #1e293b; /* Dark Slate Blue */
+  color: black;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.sidebar-header {
+  padding: 25px 20px;
+  border-bottom: 1px solid #334155;
+  text-align: center;
+}
+
+.sidebar-header h2 {
+  margin: 0;
+  color: #38bdf8; /* Light Blue */
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 1.5rem;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+  flex-grow: 1;
+  overflow-y: auto; /* Scroll if menu is too long */
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.menu-item .icon {
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+.menu-item:hover {
+  background-color: #334155;
+  color: black;
+  padding-left: 30px; /* Slide effect */
+}
+
+.menu-item.active {
+  background-color: #007bff;
+  color: white;
+  border-right: 4px solid #60a5fa;
+}
+
+.sidebar-footer {
+  padding: 20px;
+  border-top: 1px solid #334155;
+}
+
+.sign-out-btn {
+  width: 100%;
+  background-color: #ef4444; /* Red */
+  color: black;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+}
+
+.sign-out-btn:hover {
+  background-color: #dc2626;
+}
+
+/* Scrollbar styling for sidebar */
+.sidebar-menu::-webkit-scrollbar {
+  width: 6px;
+}
+.sidebar-menu::-webkit-scrollbar-thumb {
+  background-color: #475569;
+  border-radius: 3px;
+}

@@ -1,0 +1,19 @@
+/* PageTransition.css */
+
+.page-transition {
+  width: 100%;
+  min-height: 100vh;
+  animation: pageFadeIn 0.5s ease-out;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

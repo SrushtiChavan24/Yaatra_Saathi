@@ -1,0 +1,558 @@
+/* src/pages/dashboard/DashboardHome.css */
+
+/* --- LAYOUT CONTAINER --- */
+.dashboard-home-container {
+  padding: 30px;
+  animation: fadeIn 0.5s ease-out;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- HERO SECTION --- */
+.hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-radius: 20px;
+  padding: 40px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Background decoration circle */
+.hero-banner::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -10%;
+  width: 300px;
+  height: 300px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 50%;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+.weather-badge {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  padding: 10px 20px;
+  border-radius: 50px;
+  width: fit-content;
+  backdrop-filter: blur(5px);
+}
+
+.weather-badge .weather-icon {
+  font-size: 2rem;
+  margin-right: 15px;
+}
+
+.weather-badge div {
+  display: flex;
+  flex-direction: column;
+}
+
+.weather-badge strong {
+  font-size: 1.2rem;
+}
+
+.weather-badge span {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+/* --- QUICK PLANNER WIDGET --- */
+.quick-planner-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 350px;
+  color: #333;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 2;
+}
+
+.quick-planner-card h3 {
+  margin-top: 0;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.flex-row {
+  display: flex;
+  gap: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 0.95rem;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.plan-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #007bff, #00d2ff);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+}
+
+.plan-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+}
+
+/* --- STATS SECTION --- */
+.stats-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border: 1px solid #f1f5f9;
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-box .icon {
+  font-size: 2.5rem;
+  margin-right: 20px;
+  background: #f8fafc;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.stat-box .info h4 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #1e293b;
+}
+
+.stat-box .info p {
+  margin: 5px 0 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.mini-btn {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: 1px solid #e2e8f0;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #007bff;
+  font-size: 0.8rem;
+}
+
+.mini-btn:hover {
+  background: #f0f9ff;
+}
+
+/* Green accent for Eco Box */
+.eco-box .icon { color: #10b981; background: #ecfdf5; }
+.eco-box:hover { border-color: #10b981; }
+
+/* Blue accent for Trip Box */
+.trip-box .icon { color: #3b82f6; background: #eff6ff; }
+
+/* Gold accent for Wallet */
+.wallet-box .icon { color: #f59e0b; background: #fffbeb; }
+
+/* --- RECOMMENDATIONS GRID --- */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 1.5rem;
+  color: #1e293b;
+  margin: 0;
+}
+
+.section-header a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.rec-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #f1f5f9;
+}
+
+.rec-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.rec-image {
+  height: 150px;
+  background: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+}
+
+.rec-details {
+  padding: 20px;
+}
+
+.tag {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.tag.spiritual { background: #fff7ed; color: #ea580c; }
+.tag.adventure { background: #eff6ff; color: #2563eb; }
+.tag.nature { background: #f0fdf4; color: #16a34a; }
+.tag.history { background: #fdf2f8; color: #db2777; }
+
+.rec-details h4 {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+.rec-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.explore-btn {
+  width: 100%;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  border-radius: 8px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.explore-btn:hover {
+  background: #1e293b;
+  color: white;
+  border-color: #1e293b;
+}
+
+/* --- RECENT ACTIVITY --- */
+.recent-activity-list {
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  border: 1px solid #f1f5f9;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-icon {
+  width: 40px;
+  height: 40px;
+  background: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+}
+
+.activity-info {
+  flex-grow: 1;
+}
+
+.activity-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.activity-info p {
+  margin: 4px 0 0 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-right: 15px;
+}
+
+.status-badge.planned { background: #eff6ff; color: #3b82f6; }
+.status-badge.booked { background: #f0fdf4; color: #16a34a; }
+.status-badge.saved { background: #fff1f2; color: #e11d48; }
+
+.action-icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #cbd5e1;
+}
+
+.action-icon-btn:hover {
+  color: #007bff;
+}
+
+/* No Activities Message */
+.no-activities {
+  padding: 40px 20px;
+  text-align: center;
+  color: #64748b;
+}
+
+.no-activities p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+/* --- FEATURED FAQ CARD --- */
+.featured-faq-card {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-radius: 16px;
+  padding: 24px;
+  margin: 40px 0;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.featured-faq-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.faq-card-icon {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.faq-card-content {
+  flex: 1;
+}
+
+.faq-card-content h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.faq-card-content p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.faq-card-button {
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.faq-card-button:hover {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+  transform: translateX(4px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* --- CONTACT & SUPPORT CARD --- */
+.contact-support-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 40px 0;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-support-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card-header h3 {
+  margin: 0 0 20px 0;
+  font-size: 1.3rem;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.contact-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-label {
+  font-weight: 600;
+  color: #64748b;
+  font-size: 0.95rem;
+  min-width: 80px;
+}
+
+.contact-link {
+  color: #3b82f6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.contact-text {
+  color: #1e293b;
+  font-size: 0.95rem;
+}
+
+.contact-card-button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.contact-card-button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Responsive for new cards */
+@media (max-width: 768px) {
+  .featured-faq-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .faq-card-button {
+    width: 100%;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-label {
+    min-width: auto;
+  }
+}

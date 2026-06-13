@@ -1,0 +1,80 @@
+.wallet-page-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.wallet-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  padding: 24px 24px 28px;
+  text-align: center;
+}
+
+.wallet-card h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.wallet-balance-label {
+  margin-top: 12px;
+  margin-bottom: 2px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.wallet-balance {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 20px;
+}
+
+.wallet-form {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wallet-form label {
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.wallet-form input {
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 10px 12px;
+  font-size: 1rem;
+}
+
+.wallet-form button {
+  margin-top: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: #3b82f6;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.wallet-form button:hover {
+  background: #2563eb;
+}
+
+.wallet-note {
+  margin-top: 14px;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+

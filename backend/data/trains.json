@@ -1,0 +1,68 @@
+[
+  {
+    "id": "TR001",
+    "trainName": "Rajdhani Express",
+    "trainNumber": "12951",
+    "from": "Mumbai",
+    "to": "Delhi",
+    "departureTime": "16:25",
+    "arrivalTime": "08:15",
+    "duration": "15h 50m",
+    "price": 2500,
+    "class": "AC 3 Tier",
+    "available": true
+  },
+  {
+    "id": "TR002",
+    "trainName": "Shatabdi Express",
+    "trainNumber": "12009",
+    "from": "Pune",
+    "to": "Mumbai",
+    "departureTime": "06:00",
+    "arrivalTime": "10:15",
+    "duration": "4h 15m",
+    "price": 850,
+    "class": "AC Chair Car",
+    "available": true
+  },
+  {
+    "id": "TR003",
+    "trainName": "Duronto Express",
+    "trainNumber": "12259",
+    "from": "Delhi",
+    "to": "Bangalore",
+    "departureTime": "11:50",
+    "arrivalTime": "14:20",
+    "duration": "26h 30m",
+    "price": 3200,
+    "class": "AC 2 Tier",
+    "available": true
+  },
+  {
+    "id": "TR004",
+    "trainName": "Garib Rath",
+    "trainNumber": "12213",
+    "from": "Mumbai",
+    "to": "Goa",
+    "departureTime": "22:00",
+    "arrivalTime": "10:30",
+    "duration": "12h 30m",
+    "price": 450,
+    "class": "AC 3 Tier",
+    "available": true
+  },
+  {
+    "id": "TR005",
+    "trainName": "Tejas Express",
+    "trainNumber": "22119",
+    "from": "Mumbai",
+    "to": "Ahmedabad",
+    "departureTime": "06:40",
+    "arrivalTime": "13:05",
+    "duration": "6h 25m",
+    "price": 1200,
+    "class": "AC Chair Car",
+    "available": true
+  }
+]
+

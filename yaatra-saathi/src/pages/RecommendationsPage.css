@@ -1,0 +1,130 @@
+.reco-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px 60px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.reco-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.reco-header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.reco-header p {
+  color: #64748b;
+}
+
+.reco-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.reco-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.reco-card-image {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+  background: #f9fafb;
+}
+
+.reco-card-body {
+  padding: 16px 18px 18px;
+}
+
+.reco-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.reco-tag.spiritual {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.reco-tag.adventure {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.reco-tag.nature {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.reco-tag.history {
+  background: #fdf2f8;
+  color: #db2777;
+}
+
+.reco-card-body h3 {
+  font-size: 1.05rem;
+  margin: 4px 0 6px;
+  color: #0f172a;
+}
+
+.reco-meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.reco-footer {
+  display: flex;
+  gap: 8px;
+}
+
+.reco-book-btn {
+  flex: 1;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #3b82f6;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reco-book-btn:hover {
+  background: #2563eb;
+}
+
+.reco-cart-btn {
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f9fafb;
+  color: #111827;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.reco-cart-btn:hover {
+  background: #e5e7eb;
+}
+
+

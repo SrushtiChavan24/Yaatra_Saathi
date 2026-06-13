@@ -1,0 +1,63 @@
+[
+  {
+    "id": "DST001",
+    "name": "Goa Beach Package",
+    "location": "Goa",
+    "duration": "3 Days",
+    "price": 8500,
+    "includes": ["Hotel Stay", "Beach Activities", "Local Transport", "Breakfast"],
+    "description": "Experience the beautiful beaches of Goa with this comprehensive package",
+    "available": true
+  },
+  {
+    "id": "DST002",
+    "name": "Manali Hill Station",
+    "location": "Manali",
+    "duration": "4 Days",
+    "price": 12000,
+    "includes": ["Hotel Stay", "Sightseeing", "Adventure Activities", "Meals"],
+    "description": "Explore the scenic beauty of Manali with adventure activities",
+    "available": true
+  },
+  {
+    "id": "DST003",
+    "name": "Jaipur Heritage Tour",
+    "location": "Jaipur",
+    "duration": "2 Days",
+    "price": 6000,
+    "includes": ["Hotel Stay", "Heritage Sites", "Guided Tour", "Breakfast"],
+    "description": "Discover the royal heritage of Jaipur",
+    "available": true
+  },
+  {
+    "id": "DST004",
+    "name": "Kerala Backwaters",
+    "location": "Kerala",
+    "duration": "5 Days",
+    "price": 15000,
+    "includes": ["Resort Stay", "Houseboat", "Local Transport", "All Meals"],
+    "description": "Relax in the serene backwaters of Kerala",
+    "available": true
+  },
+  {
+    "id": "DST005",
+    "name": "Shimla Weekend Getaway",
+    "location": "Shimla",
+    "duration": "3 Days",
+    "price": 9000,
+    "includes": ["Hotel Stay", "Toy Train Ride", "Sightseeing", "Breakfast"],
+    "description": "Enjoy a peaceful weekend in the hills",
+    "available": true
+  },
+  {
+    "id": "DST006",
+    "name": "Mumbai City Tour",
+    "location": "Mumbai",
+    "duration": "2 Days",
+    "price": 5500,
+    "includes": ["Hotel Stay", "City Tour", "Local Transport", "Breakfast"],
+    "description": "Explore the vibrant city of Mumbai",
+    "available": true
+  }
+]
+

@@ -1,0 +1,15 @@
+.ecotoken-form-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.ecotoken-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

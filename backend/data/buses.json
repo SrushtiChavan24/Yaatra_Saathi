@@ -1,0 +1,75 @@
+[
+  {
+    "id": "BS001",
+    "operator": "Volvo Multi-Axle",
+    "from": "Mumbai",
+    "to": "Pune",
+    "departureTime": "08:00",
+    "arrivalTime": "11:30",
+    "duration": "3h 30m",
+    "price": 500,
+    "type": "AC Sleeper",
+    "available": true
+  },
+  {
+    "id": "BS002",
+    "operator": "Mercedes Benz",
+    "from": "Pune",
+    "to": "Goa",
+    "departureTime": "22:00",
+    "arrivalTime": "06:00",
+    "duration": "8h",
+    "price": 800,
+    "type": "AC Sleeper",
+    "available": true
+  },
+  {
+    "id": "BS003",
+    "operator": "Scania Multi-Axle",
+    "from": "Delhi",
+    "to": "Jaipur",
+    "departureTime": "09:00",
+    "arrivalTime": "14:00",
+    "duration": "5h",
+    "price": 600,
+    "type": "AC Semi-Sleeper",
+    "available": true
+  },
+  {
+    "id": "BS004",
+    "operator": "Volvo Multi-Axle",
+    "from": "Bangalore",
+    "to": "Mysore",
+    "departureTime": "07:00",
+    "arrivalTime": "10:00",
+    "duration": "3h",
+    "price": 400,
+    "type": "AC Seater",
+    "available": true
+  },
+  {
+    "id": "BS005",
+    "operator": "Mercedes Benz",
+    "from": "Mumbai",
+    "to": "Ahmedabad",
+    "departureTime": "20:00",
+    "arrivalTime": "05:00",
+    "duration": "9h",
+    "price": 900,
+    "type": "AC Sleeper",
+    "available": true
+  },
+  {
+    "id": "BS006",
+    "operator": "Scania Multi-Axle",
+    "from": "Delhi",
+    "to": "Manali",
+    "departureTime": "18:00",
+    "arrivalTime": "08:00",
+    "duration": "14h",
+    "price": 1200,
+    "type": "AC Sleeper",
+    "available": true
+  }
+]
+

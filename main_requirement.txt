@@ -1,0 +1,158 @@
+# Yaatra Saathi - Main Requirements & Dependencies
+
+## Backend Dependencies (Node.js)
+
+### Core Dependencies
+- express@^5.1.0
+- mongoose@^9.0.0
+- cors@^2.8.5
+- dotenv@^17.2.3
+- body-parser@^2.2.1
+- axios@^1.4.0
+- twilio@^5.10.7
+- bcryptjs@^2.4.3
+
+### Development Dependencies
+- nodemon@^3.1.11
+
+## Frontend Dependencies (React)
+
+### Core Dependencies
+- react@^18.2.0
+- react-dom@^18.2.0
+- react-router-dom@^6.8.0
+
+### Build Tools
+- vite@^4.0.0
+- @vitejs/plugin-react@^4.0.0
+
+## Python AI Dependencies
+
+### Core Dependencies
+- flask@^2.3.0
+- flask-cors@^4.0.0
+- numpy@^1.24.0
+- sentence-transformers@^2.2.0 (optional, for AI features)
+- torch@^2.0.0 (optional, for AI features)
+
+## Database
+- MongoDB (MongoDB Atlas or local MongoDB)
+
+## External Services
+- Twilio (for WhatsApp integration)
+- ngrok (for webhook testing in development)
+
+## Installation Instructions
+
+### Backend Setup
+```bash
+cd backend
+npm install
+```
+
+### Frontend Setup
+```bash
+cd yaatra-saathi
+npm install
+```
+
+### Python AI Setup
+```bash
+cd backend/AI Script
+pip install flask flask-cors numpy
+# Optional: For full AI features
+pip install sentence-transformers torch
+```
+
+## Environment Variables Required
+
+### Backend (.env)
+```
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+NODE_ENV=development
+TWILIO_ACCOUNT_SID=your_twilio_account_sid
+TWILIO_AUTH_TOKEN=your_twilio_auth_token
+TWILIO_WHATSAPP_NUMBER=whatsapp:+14155238886
+WHATSAPP_PROVIDER=twilio
+PYTHON_AI_URL=http://localhost:3333
+API_BASE_URL=http://localhost:5000
+```
+
+### Frontend (.env)
+```
+VITE_API_URL=http://localhost:5000/api
+```
+
+## Running the Application
+
+### 1. Start MongoDB
+- Local: `mongod`
+- Or use MongoDB Atlas cloud connection
+
+### 2. Start Backend Server
+```bash
+cd backend
+npm start
+```
+
+### 3. Start Python AI Server (Optional)
+```bash
+cd backend/AI Script
+python app.py
+```
+
+### 4. Start Frontend
+```bash
+cd yaatra-saathi
+npm run dev
+```
+
+### 5. Start ngrok (for WhatsApp webhook)
+```bash
+ngrok http 5000
+```
+
+## Project Structure
+
+```
+yaatra-saathi/
+├── backend/
+│   ├── models/          # MongoDB schemas
+│   ├── controllers/     # Route handlers
+│   ├── routes/         # API routes
+│   ├── services/       # Business logic
+│   ├── middleware/     # Auth, spam detection
+│   ├── config/         # Database config
+│   └── AI Script/      # Python AI chatbot
+├── yaatra-saathi/
+│   ├── src/
+│   │   ├── components/  # React components
+│   │   ├── pages/      # Page components
+│   │   ├── contexts/   # React contexts
+│   │   └── utils/      # Utilities
+│   └── package.json
+└── main_requirement.txt
+```
+
+## Key Features Implemented
+
+1.  User Authentication & Authorization
+2.  Cart & Checkout System
+3. Payment Gateway Integration
+4. WhatsApp Integration (Twilio)
+5.  AI Chatbot (Python Flask)
+6.  EcoTokens System
+7.  Admin Panel
+8.  Spam Detection
+9. Booking & Payment History
+10. Wallet System
+
+## Notes
+
+- Python AI server runs on port 3333
+- Backend API runs on port 5000
+- Frontend runs on port 5173 (Vite default)
+- WhatsApp webhook requires ngrok for local development
+- MongoDB connection required for all database operations
+

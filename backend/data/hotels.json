@@ -1,0 +1,69 @@
+[
+  {
+    "id": "HT001",
+    "name": "Grand Hotel Goa",
+    "location": "Goa",
+    "city": "Goa",
+    "price": 3500,
+    "rating": 4.5,
+    "amenities": ["WiFi", "Pool", "Spa", "Restaurant"],
+    "available": true,
+    "rooms": 50
+  },
+  {
+    "id": "HT002",
+    "name": "Beachside Resort Mumbai",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "price": 4500,
+    "rating": 4.7,
+    "amenities": ["WiFi", "Pool", "Beach Access", "Restaurant", "Gym"],
+    "available": true,
+    "rooms": 75
+  },
+  {
+    "id": "HT003",
+    "name": "Heritage Palace Jaipur",
+    "location": "Jaipur",
+    "city": "Jaipur",
+    "price": 2800,
+    "rating": 4.3,
+    "amenities": ["WiFi", "Restaurant", "Parking", "Room Service"],
+    "available": true,
+    "rooms": 40
+  },
+  {
+    "id": "HT004",
+    "name": "Mountain View Manali",
+    "location": "Manali",
+    "city": "Manali",
+    "price": 3200,
+    "rating": 4.6,
+    "amenities": ["WiFi", "Heating", "Restaurant", "Skiing"],
+    "available": true,
+    "rooms": 30
+  },
+  {
+    "id": "HT005",
+    "name": "Luxury Stay Delhi",
+    "location": "Delhi",
+    "city": "Delhi",
+    "price": 5000,
+    "rating": 4.8,
+    "amenities": ["WiFi", "Pool", "Spa", "Restaurant", "Gym", "Concierge"],
+    "available": true,
+    "rooms": 100
+  },
+  {
+    "id": "HT006",
+    "name": "Backwaters Resort Kerala",
+    "location": "Kerala",
+    "city": "Kerala",
+    "price": 3800,
+    "rating": 4.4,
+    "amenities": ["WiFi", "Pool", "Boat Tours", "Restaurant"],
+    "available": true,
+    "rooms": 45
+  }
+]
+
